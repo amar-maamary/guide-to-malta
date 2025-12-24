@@ -1,0 +1,177 @@
+body{
+  background-color:  rgb(244, 247, 246);
+}
+nav ul li{
+  display: inline;
+  list-style: none;
+  margin-right: 10%;
+  margin-left: 10%;
+  height: 10%;
+}
+nav{
+  position: fixed;
+  background-color: rgb(28, 165, 158);
+  top: 0px;
+  width: 100%;
+  z-index: 1;
+}
+a:link {
+  text-decoration: none;
+  font-size: 3vw;
+  color: rgb(214, 148, 62);
+  font-weight: bold;
+  }
+  
+a:visited {
+  color: rgb(226, 175, 109);
+} 
+a:hover {
+  color: rgb(214, 148, 62) ;
+  text-decoration: underline;
+  font-size: 3.2vw;
+}
+a:active {
+  color: rgb(214, 148, 62);
+  text-decoration: underline;
+}
+h1{
+  position: relative;
+  top: 80px;
+  text-align: center;
+  color:  rgb(214, 148, 62);
+  font-size: 0vw;
+  text-shadow: 0px 0px rgb(144, 187, 184);
+  animation: title 2s ease-out 1;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;
+}
+@keyframes title{
+  0%{top:0px; font-size: 4.6vw; text-shadow: 0px 0px  rgb(244, 247, 246);}
+  50%{top: 80px; font-size: 4.6vw;}
+  75%{top: 80px; font-size: 5vw; text-shadow: -5px -5px  rgb(144, 187, 184);}
+  85%{top: 80px; font-size: 5vw; text-shadow: 4px 4px rgb(209, 230, 228);}
+  100%{top: 80px; font-size: 4.6vw; text-shadow: 4px 4px rgb(144, 187, 184);}
+}
+iframe, img{
+  border:2px groove rgb(28, 165, 158);
+  border-radius: 10px;
+}
+#youtube{
+  margin: auto;
+  display: block;
+  margin-top: 100px;
+  width: 60%;
+  height: 65vh;
+  /*color:  rgb(226, 158, 68) ;*/
+}
+.container{
+  font-size: 1.7vw;
+  color:  rgb(214, 148, 62) ;
+  margin-right: 7.9%;
+  margin-left: 7.9%;
+  margin-top: 7.9%;
+  padding: 10px;
+  font-weight: 300;
+  border: 3px groove rgb(28, 165, 158); 
+  border-radius: 10px;
+  background-color: rgb(181, 216, 214);
+  word-spacing: 2px;
+}
+.row{
+  display: flex;
+}
+.p1{
+  width: 44%;
+  margin-right: auto;
+  margin-left: 20px;
+}
+.p2{
+  width: 44%;
+}
+.img1{
+  width: 38.2%;
+  height: auto;
+  margin-left: 20px;
+  margin-right:auto;
+  margin-bottom: 50px;
+} 
+.img2{
+  width: 38.2%;
+  height: auto;
+  margin-right: 55px;
+  margin-bottom: 50px;
+}
+.info{
+  width: 500px;
+  margin: auto;
+}
+.images{
+  width: 40.8%;
+  height: 40.6vh;
+  margin: auto;
+}
+h2{
+  text-align: center;
+  text-decoration: underline wavy;
+  text-shadow: 3px 3px rgb(144, 187, 184);
+}
+.food{
+  width: 20%;
+  height: 30vh;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+ul{
+  list-style: none;
+}
+li{
+  font-weight: bold;
+}
+.ingredients{
+  border: 3px groove rgb(28, 165, 158); 
+  border-radius: 10px;
+  font-size: 1.5vw;
+  background-color: rgb(153, 197, 195);
+}
+button{
+  background-color:  rgb(153, 197, 195);
+  color:rgb(214, 148, 62);
+  font-size: 1.5vw;
+  margin-bottom: 50px;
+  border: 3px groove rgb(28, 165, 158); 
+  border-radius: 10px;
+}
+footer{
+  color:rgb(214, 148, 62);  
+  text-align: right;
+  font-family: 'Courier New', Courier, monospace;
+  font-style: italic;
+  font-weight: bold;
+  padding: 10px;
+  font-size: 1.5vw;
+}
+#preloader{
+  background:  rgb(28, 165, 158) url(preloader-featured.gif ) no-repeat center center;
+  background-size: 100%;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: 100;
+  top: 0px;
+}
+table, th, td {
+  border:2px groove rgb(28, 165, 158);
+  border-radius: 10px;
+  text-align: center;
+}
+th{
+  background-color: rgb(153, 197, 195);
+  font-size: 2.3vw;
+}
+table{
+  width: 95%;
+  margin: auto;
+  margin-bottom: 10px;
+  background-color: rgb(245, 250, 250);
+}
+
